@@ -3,7 +3,7 @@ name: i18n
 on:
   push:
     branches:
-    - master
+      - master
 
 jobs:
   cd:
@@ -28,4 +28,3 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
-

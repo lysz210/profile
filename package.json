@@ -13,7 +13,8 @@
     "build-storybook": "storybook build"
   },
   "dependencies": {
-    "vue": "^3.5.46"
+    "vue": "^3.5.46",
+    "vue-i18n": "^11.4.24"
   },
   "devDependencies": {
     "@module-federation/rsbuild-plugin": "^2.9.4",
