@@ -19,12 +19,12 @@ interface WorkExperienceItem {
   settore: string;
 }
 
-export type WorkExperiencesMessages = Record<
+export type WorkExperienceMessages = Record<
   WorkExperienceKey,
   WorkExperienceItem
 >;
 
-const en: WorkExperiencesMessages = {
+const en: WorkExperienceMessages = {
   interlogica: {
     from: '202112',
     periodo: 'December 2021 – Present',
@@ -126,7 +126,7 @@ const en: WorkExperiencesMessages = {
   },
 };
 
-export const messages: Record<SupportedLocale, WorkExperiencesMessages> = {
+export const messages: Record<SupportedLocale, WorkExperienceMessages> = {
   en,
   it: {
     interlogica: {

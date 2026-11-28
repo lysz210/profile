@@ -49,11 +49,15 @@ const en = {
   surname: 'Sun',
   drivingLicence: 'B',
   socials,
+  cvFilename: 'CV_lingyong_sun_EN.pdf'
 };
 
 export type PersonalDataMessages = typeof en;
 
 export const messages: Record<SupportedLocale, PersonalDataMessages> = {
   en,
-  it: { ...en },
+  it: {
+    ...en,
+    cvFilename: 'CV_lingyong_sun_IT.pdf'
+  },
 };
