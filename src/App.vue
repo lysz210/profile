@@ -1,11 +1,12 @@
 <template>
-  <div class="content">
-    <h1>Rsbuild with Vue</h1>
-    <p>Start building amazing things with Rsbuild.</p>
-  </div>
+  <RouterView />
 </template>
 
-<style scoped>
+<script setup lang="ts">
+import { RouterView } from 'vue-router';
+</script>
+
+<style>
 .content {
   display: flex;
   min-height: 100vh;

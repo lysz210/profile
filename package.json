@@ -4,6 +4,8 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "pdf:dev": "rsbuild dev --config rsbuild.pdf.config.ts",
+    "prebuild": "tsx scripts/generate-pdf.ts",
     "build": "vue-tsc && rsbuild build",
     "dev": "rsbuild",
     "format": "prettier --write .",
@@ -14,7 +16,8 @@
   },
   "dependencies": {
     "vue": "^3.5.46",
-    "vue-i18n": "^11.4.24"
+    "vue-i18n": "^11.4.24",
+    "vue-router": "^5.5.3"
   },
   "devDependencies": {
     "@module-federation/rsbuild-plugin": "^2.9.4",
@@ -25,9 +28,11 @@
     "@storybook/addon-docs": "^10.6.9",
     "@types/node": "^26.6.6",
     "prettier": "^3.9.10",
+    "puppeteer": "^25.19.0",
     "storybook": "^10.6.9",
     "storybook-vue3-rsbuild": "latest",
     "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
     "typescript": "^6.0.3",
     "vue-tsc": "^3.3.14"
   }

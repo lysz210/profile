@@ -17,3 +17,5 @@ dist/
 
 *storybook.log
 storybook-static
+
+public/CV*.pdf
