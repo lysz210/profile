@@ -18,6 +18,9 @@ importers:
         specifier: ^5.5.3
         version: 5.5.3(@rsbuild/core@2.3.5(@module-federation/runtime-tools@2.9.4))(@rspack/core@2.3.4(@module-federation/runtime-tools@2.9.4)(@swc/helpers@0.5.24))(@vue/compiler-sfc@3.5.46)(esbuild@0.28.2)(vue@3.5.46(typescript@6.0.3))(webpack@5.113.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(lightningcss@1.33.0)(postcss@8.5.34))
     devDependencies:
+      '@fontsource/merriweather':
+        specifier: ^5.3.0
+        version: 5.3.0
       '@module-federation/rsbuild-plugin':
         specifier: ^2.9.4
         version: 2.9.4(@rsbuild/core@2.3.5(@module-federation/runtime-tools@2.9.4))(@rspack/core@2.3.4(@module-federation/runtime-tools@2.9.4)(@swc/helpers@0.5.24))(typescript@6.0.3)(vue-tsc@3.3.14(typescript@6.0.3))(webpack@5.113.0(clean-css@5.3.3)(esbuild@0.28.2)(html-minifier-terser@7.2.0)(lightningcss@1.33.0)(postcss@8.5.34))
@@ -453,6 +456,9 @@ packages:
     engines: {node: '>=18'}
     cpu: [x64]
     os: [win32]
+
+  '@fontsource/merriweather@5.3.0':
+    resolution: {integrity: sha512-9LpPsNTYzRALj468Uj1K9Usl5eXk991L/kKmcpdWbTF1na9NfMyAXMgUABlMReViU1MYBz9kJ8jEzEOtX9qGDg==}
 
   '@intlify/core-base@11.4.24':
     resolution: {integrity: sha512-lFEs4lR28ek9FP4AUoPQch5H2m4Jbf9jOUnIpHmapDda9ZNQueRGqac9hiIrQC2AxUXMMxSNceUhn9mNe/FuCQ==}
@@ -3478,6 +3484,8 @@ snapshots:
 
   '@esbuild/win32-x64@0.28.2':
     optional: true
+
+  '@fontsource/merriweather@5.3.0': {}
 
   '@intlify/core-base@11.4.24':
     dependencies:

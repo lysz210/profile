@@ -1,7 +1,15 @@
 import type { SupportedLocale, LocalizedLink } from '../types';
 
-type WorkExperienceKey =
-  'interlogica' | 'ti' | 'sit' | 'flunch' | 'mcdonalds' | 'family';
+export const WORK_EXPERIENCE_KEYS = [
+  'interlogica',
+  'ti',
+  'sit',
+  'flunch',
+  'mcdonalds',
+  'family',
+] as const;
+
+export type WorkExperienceKey = (typeof WORK_EXPERIENCE_KEYS)[number];
 
 interface CompanyInfo {
   name?: string; // Used when there is no link (e.g., family business)
@@ -40,7 +48,7 @@ const en: WorkExperienceMessages = {
     attivita: [
       'Backend developer for Unipol Rental',
       'Billing module with Yii2 framework',
-      'PoC for AI frameworks integration',
+      'PoC for AI framework integration',
     ],
     settore: 'Information Technology',
   },
@@ -131,7 +139,7 @@ export const messages: Record<SupportedLocale, WorkExperienceMessages> = {
   it: {
     interlogica: {
       from: '202112',
-      periodo: 'Dicembre 2021 – in corso',
+      periodo: 'dicembre 2021 – in corso',
       ruolo: 'Sviluppatore Backend',
       azienda: {
         link: {
@@ -150,7 +158,7 @@ export const messages: Record<SupportedLocale, WorkExperienceMessages> = {
     },
     ti: {
       from: '201901',
-      periodo: 'Gennaio 2019 – Novembre 2021',
+      periodo: 'gennaio 2019 – novembre 2021',
       ruolo: 'Consulente IT presso Reply a Silea',
       clientLink: {
         href: 'https://www.reply.com/it/',
@@ -173,7 +181,7 @@ export const messages: Record<SupportedLocale, WorkExperienceMessages> = {
     },
     sit: {
       from: '201608',
-      periodo: 'Agosto 2016 – Dicembre 2018',
+      periodo: 'agosto 2016 – dicembre 2018',
       ruolo: 'Sviluppatore Web',
       azienda: {
         link: {
@@ -193,7 +201,7 @@ export const messages: Record<SupportedLocale, WorkExperienceMessages> = {
     },
     flunch: {
       from: '2004',
-      periodo: '2004 – 21 Giugno 2013',
+      periodo: '2004 – 21 giugno 2013',
       ruolo: 'Pizzaiolo',
       azienda: {
         link: {
