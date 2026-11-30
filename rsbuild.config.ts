@@ -19,6 +19,7 @@ export default defineConfig({
   },
   output: {
     sourceMap: false,
+    assetPrefix: 'auto',
   },
   plugins: [pluginModuleFederation(moduleFederationConfig)],
 });
