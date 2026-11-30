@@ -10,9 +10,7 @@
     "dev": "rsbuild",
     "format": "prettier --write .",
     "lint": "rslint",
-    "preview": "rsbuild preview",
-    "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "preview": "rsbuild preview"
   },
   "dependencies": {
     "vue": "^3.5.46",
@@ -26,12 +24,9 @@
     "@rsbuild/plugin-tailwindcss": "^2.0.3",
     "@rsbuild/plugin-vue": "^2.0.1",
     "@rslint/core": "^0.9.5",
-    "@storybook/addon-docs": "^10.6.9",
     "@types/node": "^26.6.6",
     "prettier": "^3.9.10",
     "puppeteer": "^25.19.0",
-    "storybook": "^10.6.9",
-    "storybook-vue3-rsbuild": "latest",
     "tailwindcss": "^4.3.5",
     "tsx": "^4.23.15",
     "typescript": "^6.0.3",
