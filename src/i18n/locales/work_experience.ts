@@ -11,13 +11,13 @@ export const WORK_EXPERIENCE_KEYS = [
 
 export type WorkExperienceKey = (typeof WORK_EXPERIENCE_KEYS)[number];
 
-interface CompanyInfo {
+export interface CompanyInfo {
   name?: string; // Used when there is no link (e.g., family business)
   link?: LocalizedLink;
   address?: string;
 }
 
-interface WorkExperienceItem {
+export interface WorkExperienceItem {
   from: string;
   periodo: string;
   ruolo: string;
