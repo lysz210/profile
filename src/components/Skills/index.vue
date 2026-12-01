@@ -12,12 +12,12 @@
                 <span>{{ content.title }}</span>
                 <ul
                   v-if="content.content"
-                  class="list-none flex flex-wrap items-center gap-x-2"
+                  class="flex list-none flex-wrap items-center gap-x-2"
                 >
                   <li
                     v-for="(subcontent, k) in content.content"
                     :key="k"
-                    class="after:content-['-'] after:ml-2 last:after:content-none"
+                    class="after:ml-2 after:content-['-'] last:after:content-none"
                   >
                     {{ subcontent }}
                   </li>

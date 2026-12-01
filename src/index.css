@@ -30,7 +30,7 @@
   }
 
   a {
-    @apply underline text-inherit;
+    @apply text-inherit underline;
   }
 
   ul {
@@ -42,14 +42,14 @@
   }
 
   section {
-    @apply break-inside-avoid mt-2 mb-0 border-b-2 border-[#2056AE] px-[1.2rem] pb-2;
+    @apply mt-2 mb-0 break-inside-avoid border-b-2 border-[#2056AE] px-[1.2rem] pb-2;
   }
   section h1 {
-    @apply text-[#82b9de] font-extrabold text-[1.6rem];
+    @apply text-[1.6rem] font-extrabold text-[#82b9de];
     font-variant: small-caps;
   }
   section > dl > dt {
-    @apply text-[#2056AE] mt-2 text-[1.2rem] w-full block text-left;
+    @apply mt-2 block w-full text-left text-[1.2rem] text-[#2056AE];
   }
 
   section > dl > dd {

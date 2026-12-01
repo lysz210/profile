@@ -12,7 +12,7 @@
 
       <dt>{{ uit('socials') }}</dt>
       <dd>
-        <ul class="list-none pl-0 flex flex-wrap gap-4">
+        <ul class="flex list-none flex-wrap gap-4 pl-0">
           <li v-for="(social, i) in tm('socials')" :key="i">
             <span>{{ social.name }}</span>:
             <a v-if="social.url" :href="social.url" :title="social.name">{{
