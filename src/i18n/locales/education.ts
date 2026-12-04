@@ -1,10 +1,12 @@
 import type { SupportedLocale, LocalizedLink } from '../types';
 
-const education: Array<{
+export type EducationItem = {
   periodo: string;
   istituto: string | LocalizedLink;
   corso: string | LocalizedLink;
-}> = [
+};
+
+const education: Array<EducationItem> = [
   {
     periodo: 'September 2013 – Present',
     istituto: {
@@ -48,15 +50,18 @@ const education: Array<{
   },
 ];
 
-const languages: {
+export type OthersLanguageItem = {
+  name: string;
+  comprensione: string;
+  parlato: string;
+  scritto: string;
+};
+
+export type LanguagesItem = {
   motherTongue: string;
-  others: Array<{
-    name: string;
-    comprensione: string;
-    parlato: string;
-    scritto: string;
-  }>;
-} = {
+  others: Array<OthersLanguageItem>;
+};
+const languages: LanguagesItem = {
   motherTongue: 'Italian',
   others: [
     {

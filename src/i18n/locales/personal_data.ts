@@ -1,12 +1,14 @@
+import type { SocialIconKey } from '../../components/icons/socials';
 import type { SupportedLocale } from '../types';
 
-const socials: Array<{
+export type SocialItem = {
   name: string;
   username: string;
-  icon: string;
+  icon: SocialIconKey;
   color: `#${string}`;
   url: string;
-}> = [
+};
+const socials: Array<SocialItem> = [
   {
     name: 'LinkedIn',
     username: 'Lysz210',

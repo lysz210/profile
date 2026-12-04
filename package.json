@@ -13,6 +13,8 @@
     "preview": "rsbuild preview"
   },
   "dependencies": {
+    "@fortawesome/free-brands-svg-icons": "^7.3.1",
+    "cn": "^0.5.2",
     "vue": "^3.5.46",
     "vue-i18n": "^11.4.24",
     "vue-router": "^5.5.3"
